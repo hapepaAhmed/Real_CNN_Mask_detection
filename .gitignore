@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+venv/
+.env/
+
+dataset/
+data/
+
+logs/
+checkpoints/
+saved_model/
